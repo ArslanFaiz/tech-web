@@ -1,0 +1,16 @@
+@import "tailwindcss";
+.mobile-menu a {
+  text-decoration: none !important;
+  color: white !important;
+}
+/* Mobile default: gradient is red-blue */
+.mobile-gradient {
+  fill: url(#mobileGradient);
+}
+
+/* Large screens: solid gray */
+@media (min-width: 768px) {
+  .mobile-gradient {
+    fill: #000102; /* solid gray on desktop */
+  }
+}
